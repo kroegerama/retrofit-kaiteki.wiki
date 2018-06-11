@@ -1,4 +1,4 @@
-## Usage (LiveData)
+## Usage
 
 1. Create listing by invoking `createListing()` on any retrofit call
 2. Use the LiveData objects to monitor network failures and the actual result
